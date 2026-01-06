@@ -1,0 +1,8 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+sdmproperty.co.uk	TRUE	/	FALSE	1999999999	propertyhive_recently_viewed	17918%7C11971%7C19654%7C15404
+sdmproperty.co.uk	TRUE	/	FALSE	1999999999	VgHunzUhiMyrR	%5BC0tdH
+sdmproperty.co.uk	TRUE	/	FALSE	1999999999	LHRxDYgpdcXUfJhT	FbsG%406tnr0a
+sdmproperty.co.uk	TRUE	/	FALSE	1999999999	Xkv-zFZpncIhtNq	_Ek3qrFUoiMQzY
+sdmproperty.co.uk	TRUE	/	FALSE	1999999999	SameSite	Strict
+
